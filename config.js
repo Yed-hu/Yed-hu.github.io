@@ -14,7 +14,7 @@ const CONFIG = {
   email: "yedhuprasadofficial27@gmail.com",
   linkedin: "https://www.linkedin.com/in/yedhu-prasad",
   github: "https://github.com/Yed-hu",
-  cvUrl: "./yedhu_prasad_cv.pdf",
+  cvUrl: "./Yedhu Prasad.pdf",
 
   // ─── Target industries ───────────────────────────────────────────────────────
   industries: ["Logistics · Supply Chain", "Retail · E-commerce", "Tech · SaaS"],
