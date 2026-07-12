@@ -12,7 +12,7 @@ const CONFIG = {
 
   // ─── Contact ────────────────────────────────────────────────────────────────
   email: "yedhuprasadofficial27@gmail.com",
-  linkedin: "https://www.linkedin.com/in/yedhu-prasad-734425237",
+  linkedin: "https://www.linkedin.com/in/yedhu-prasad",
   github: "https://github.com/Yed-hu",
   cvUrl: "./yedhu_prasad_cv.pdf",
 
